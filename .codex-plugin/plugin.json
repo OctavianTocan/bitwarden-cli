@@ -1,0 +1,30 @@
+{
+  "name": "bitwarden-cli",
+  "version": "0.1.0",
+  "description": "Teach Codex how to use the Bitwarden Secrets Manager CLI safely.",
+  "author": {
+    "name": "Octavian Tocan"
+  },
+  "homepage": "https://github.com/OctavianTocan/bitwarden-cli",
+  "repository": "https://github.com/OctavianTocan/bitwarden-cli",
+  "license": "MIT",
+  "keywords": [
+    "bitwarden",
+    "bws",
+    "secrets-manager",
+    "codex",
+    "security"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Bitwarden CLI",
+    "shortDescription": "Use Bitwarden Secrets Manager CLI safely.",
+    "longDescription": "A local Codex plugin containing a Bitwarden Secrets Manager CLI skill, cookbook, and safety scripts for secret lookup, env injection, and non-leaking validation.",
+    "developerName": "Octavian Tocan",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": "Help me use bws safely."
+  }
+}
